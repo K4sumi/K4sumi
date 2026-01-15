@@ -20,7 +20,7 @@
 
 ## About Me
 
-- 🔭 Im currently work on my clients solutions
+- 🔭 Im currently working on my clients solutions
 - 🌱 Mastering **Angular and C#**
 - 📫 Cómo contactarme: **carlosdfp23@gmail.com**
 
